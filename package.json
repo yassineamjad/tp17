@@ -1,0 +1,8 @@
+{
+  "name": "tp-benchmark-serialisation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start": "node index.js", "test": "node --test"},
+  "dependencies": {"protobufjs": "7.5.4", "xml-js": "1.6.11"}
+}

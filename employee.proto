@@ -1,0 +1,13 @@
+syntax = "proto3";
+package lab;
+
+message Employee {
+  uint32 id = 1;
+  string name = 2;
+  string department = 3;
+  uint32 age = 4;
+}
+
+message Employees {
+  repeated Employee employees = 1;
+}
